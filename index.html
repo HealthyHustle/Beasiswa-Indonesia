@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portal Beasiswa - Status Pendaftaran</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <header class="header">
+        <div class="logo">
+          <i class="fas fa-graduation-cap"></i>
+          <span>Portal Beasiswa Indonesia</span>
+        </div>
+        <nav class="nav">
+          <a href="#">Beranda</a>
+          <a href="#">Beasiswa</a>
+          <a href="#" class="active">Cek Status</a>
+          <a href="#">Bantuan</a>
+        </nav>
+      </header>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <div class="status-card">
+          <div class="status-header">
+            <h1>Status Pendaftaran Beasiswa</h1>
+            <p class="subtitle">Tahun Akademik 2026/2027</p>
+          </div>
+
+          <div class="applicant-info">
+            <div class="info-row">
+              <span class="label">Nama Pemohon</span>
+              <span class="value">Bayu Septiansyah</span>
+            </div>
+            <div class="info-row">
+              <span class="label">Nomor Pendaftaran</span>
+              <span class="value">BSH/2024/07842</span>
+            </div>
+            <div class="info-row">
+              <span class="label">Program Beasiswa</span>
+              <span class="value">Beasiswa Prestasi Akademik</span>
+            </div>
+            <div class="info-row">
+              <span class="label">Tanggal Pendaftaran</span>
+              <span class="value">15 FEBRUARI 2026</span>
+            </div>
+          </div>
+
+          <div class="status-result">
+            <div class="status-icon rejected">
+              <i class="fas fa-times-circle"></i>
+            </div>
+            <h2 class="status-text">TIDAK DITERIMA</h2>
+            <p class="status-message">
+              Mohon maaf, pendaftaran Beasiswa Prestasi Akademik Anda tidak
+              dapat kami terima pada periode ini.
+            </p>
+            <p class="encourage-message">
+              Jangan berkecil hati! Masih banyak kesempatan Beasiswa lainnya
+              yang bisa Anda coba. Semangat!
+            </p>
+          </div>
+
+          <div class="action-buttons">
+            <button class="btn btn-primary" onclick="window.print()">
+              <i class="fas fa-print"></i> Cetak Bukti
+            </button>
+            <button class="btn btn-secondary" onclick="location.href = '#'">
+              <i class="fas fa-search"></i> Beasiswa Lainnya
+            </button>
+          </div>
+
+          <div class="contact-info">
+            <p>
+              <i class="fas fa-info-circle"></i> Untuk informasi lebih lanjut,
+              hubungi kami di:
+            </p>
+            <p>Email: info@portalbeasiswa.id | Telp: (021) 1234-5678</p>
+          </div>
+        </div>
+      </main>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <p>&copy; 2026 Portal Beasiswa Indonesia. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
